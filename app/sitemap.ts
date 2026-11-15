@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://needaloantoday.ca';
-  const pages = ['', '/about', '/contact', '/privacy-policy', '/terms-of-use'];
+  const pages = ['', '/about', '/contact', '/privacy-policy', '/terms-of-use', '/unsubscribe'];
 
   return pages.map((page) => ({
     url: `${baseUrl}${page}`,
